@@ -5,6 +5,7 @@
 - `github.com/caddy-dns/cloudflare`
 - `github.com/ueffel/caddy-brotli`
 - `github.com/mholt/caddy-ratelimit`
+- `github.com/sablierapp/sablier-caddy-plugin`
 
 ## 发布到 Docker Hub
 
