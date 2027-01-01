@@ -7,6 +7,8 @@
 - `github.com/mholt/caddy-ratelimit`
 - `github.com/sablierapp/sablier-caddy-plugin`
 
+镜像支持 `linux/amd64` 和 `linux/arm64` 架构，并通过多架构 manifest 发布到同一 Docker Hub 标签。
+
 ## 发布到 Docker Hub
 
 在 GitHub 仓库或组织中配置以下 Actions secrets，并确保组织级 secret 已授权此仓库访问：
